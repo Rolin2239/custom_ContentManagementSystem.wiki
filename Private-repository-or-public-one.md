@@ -1,1 +1,6 @@
-Welcome to the custom_ContentManagementSystem wiki!
+Why we chose private repository in capstone project?
+
+In capstone project, student has been asked to develop, design, and/or produce a prototype product or process for the client in the pursuit of either his/her academic requirements. Students may have chance to make use of the confidential information of clients. In order to protect the confidentiality and intellectual property of the interested parties, we need to retain the confidential information. If we choose a public repository, any one can see the source code and may disclose such confidential information to others. Sensitive data because doing so can create security issues or erode your competitive advantage. In this situation, we maybe need a private repository. 
+
+Why some project chose to open source?
+There are variety of good reasons to release something under an open source license, from "more perspectives make better software" to "establishing a standard." It is important to building a sustainable project to consider your reasons for publishing as open source and use these as guidance for decision making. In a open source environment, development becomes efficient. Programmers don't need to do repeat work. Open source licensing encourages innovation through collaboration.
